@@ -186,23 +186,23 @@ Lakshmangarh, Rajasthan
     <td>Represent given Directed Graphs</td>
     <td><a href="#program-23-Represent-given-Directed-Graphs">Program 23</a></td>
 
- <tr>
-    <td>24</td>
-    <td>Graph Creation using User Input</td>
-    <td><a href="#program-24-Graph-Creation-using-User-Input">Program 24</a></td>
-</tr>
+<h2 id="program-24-Graph-Creation-using-User-Input">
+    Program 24: Graph Creation using User Input
+</h2>
 
-<tr>
-    <td>25</td>
-    <td>Breadth First Search (BFS)</td>
-    <td><a href="#program-25-Breadth-First-Search-(BFS)">Program 25</a></td>
-</tr>
+<!-- Program 24 code goes here -->
 
-<tr>
-    <td>26</td>
-    <td>Depth First Search (DFS)</td>
-    <td><a href="#program-26-Depth-First-Search-(DFS)">Program 26</a></td>
-</tr>
+<h2 id="program-25-Breadth-First-Search-(BFS)">
+    Program 25: Breadth First Search (BFS)
+</h2>
+
+<!-- Program 25 code goes here -->
+
+<h2 id="program-26-Depth-First-Search-(DFS)">
+    Program 26: Depth First Search (DFS)
+</h2>
+
+<!-- Program 26 code goes here -->
     
   <tr>
     <td>27</td>
