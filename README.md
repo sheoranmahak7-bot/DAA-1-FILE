@@ -238,13 +238,13 @@ Lakshmangarh, Rajasthan
    <tr>
     <td>32</td>
     <td>Weighted Undirected Graph</td>
-    <td><a href="#program-32- Weighted Undirected-Graph">Program 32</a></td>
+    <td><a href="#program-32-Weighted-Undirected-Graph">Program 32</a></td>
   </tr>
 
    <tr>
     <td>33</td>
     <td>Fractional Knapsack – Greedy Algorithm</td>
-    <td><a href="#program-33-Fractional Knapsack – Greedy Algorithm">Program 33</a></td>
+    <td><a href="#program-33-Fractional-Knapsack-Greedy-Algorithm">Program 33</a></td>
   </tr>
     
    <tr>
@@ -256,19 +256,19 @@ Lakshmangarh, Rajasthan
    <tr>
     <td>35</td>
     <td>Positive,Negative or Zero</td>
-    <td><a href="#program-35-Positive,Negative - or Zero">Program 35</a></td>
+    <td><a href="#program-35-Positive-Negative-or-Zero">Program 35</a></td>
   </tr>
 
   <tr>
     <td>36</td>
     <td>Day of the Week Using Nested If-Else</td>
-    <td><a href="#program-36-Day of the Week Using Nested If-Else">Program 36</a></td>
+    <td><a href="#program-36-Day-of-the-Week-Using-Nested-If-Else">Program 36</a></td>
   </tr>
 
   <tr>
     <td>37</td>
     <td>Sum of Even Numbers from 1 to N</td>
-    <td><a href="#program-37-Sum of Even Numbers - from 1 to N">Program 37</a></td>
+    <td><a href="#program-37-Sum-of-Even-Numbers-from-1-to-N">Program 37</a></td>
   </tr>
 
  <tr>
