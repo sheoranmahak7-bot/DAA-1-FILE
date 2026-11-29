@@ -185,38 +185,98 @@ Lakshmangarh, Rajasthan
     <td>23</td>
     <td>Represent given Directed Graphs</td>
     <td><a href="#program-23-Represent-given-Directed-Graphs">Program 23</a></td>
+  </tr>  
 
 <tr>
     <td>24</td>
     <td>Graph Creation using User Input</td>
     <td><a href="#program-24-Graph-Creation-using-User-Input">Program 24</a></td>
+</tr>   
     
   <tr>
     <td>25</td>
     <td>Breadth First Search (BFS)</td>
     <td><a href="#program-25-Breadth-First-Search-(BFS)">Program 25</a></td>
+  </tr>  
     
   <tr>
     <td>26</td>
     <td>Depth First Search (DFS)</td>
    <td><a href="#program-26-Depth-First-Search-(DFS)">Program 26</a></td>
- 
+  </tr> 
     
   <tr>
     <td>27</td>
     <td>Bellman-Ford Algorithm</td>
     <td><a href="#program-27-Bellman-Ford-Algorithm">Program 27</a></td>
-
+  </tr>
+  
   <tr>
     <td>28</td>
     <td>Dijkstra's Algorithm</td>
     <td><a href="#program-28-Dijkstras-Algorithm">Program 28</a></td>
-
+  </tr>
+  
   <tr>
     <td>29</td>
     <td>Weighted Graph</td>
     <td><a href="#program-29-Weighted-Graph">Program 29</a></td>
+  </tr>
+
+   <tr>
+    <td>30</td>
+    <td>Undirected Graph</td>
+    <td><a href="#program-30-Undirected-Graph">Program 30</a></td>
+  </tr>
+
+   <tr>
+    <td>31</td>
+    <td>Weighted Directed Graph</td>
+    <td><a href="#program-31-Weighted Directed-Graph">Program 31</a></td>
+  </tr>
+
+   <tr>
+    <td>32</td>
+    <td>Weighted Undirected Graph</td>
+    <td><a href="#program-32- Weighted Undirected-Graph">Program 32</a></td>
+  </tr>
+
+   <tr>
+    <td>33</td>
+    <td>Fractional Knapsack – Greedy Algorithm</td>
+    <td><a href="#program-33-Fractional Knapsack – Greedy Algorithm">Program 33</a></td>
+  </tr>
     
+   <tr>
+    <td>34</td>
+    <td>Selection Sort </td>
+    <td><a href="#program-34-Selection-Sort">Program 34</a></td>
+  </tr>
+
+   <tr>
+    <td>35</td>
+    <td>Positive,Negative or Zero</td>
+    <td><a href="#program-35-Positive,Negative - or Zero">Program 35</a></td>
+  </tr>
+
+  <tr>
+    <td>36</td>
+    <td>Day of the Week Using Nested If-Else</td>
+    <td><a href="#program-36-Day of the Week Using Nested If-Else">Program 36</a></td>
+  </tr>
+
+  <tr>
+    <td>37</td>
+    <td>Sum of Even Numbers from 1 to N</td>
+    <td><a href="#program-37-Sum of Even Numbers - from 1 to N">Program 37</a></td>
+  </tr>
+
+ <tr>
+    <td>38</td>
+    <td>Simple Calculator</td>
+    <td><a href="#program-38-Simple-Calculator">Program 38</a></td>
+  </tr>
+         
 </table>
 
 
@@ -2199,6 +2259,420 @@ g.display()
 
 ## Sample Output
 <img width="380" height="216" alt="Screenshot 2026-11-29 164043" src="https://github.com/user-attachments/assets/8516c892-b447-46ee-856f-fa51c8e63239" />
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+## Program 30 : Undirected Graph
+
+## Aim
+
+To implement an undirected graph in Python using an adjacency list representation and display the vertices and edges of the graph.
+
+## Program
+
+```
+class UndirectedGraph:
+    def __init__(self):
+        self.graph = {}
+
+    def add_vertex(self, vertex):
+        if vertex not in self.graph:
+            self.graph[vertex] = []
+
+    def add_edge(self, u, v):
+        self.add_vertex(u)
+        self.add_vertex(v)
+
+        self.graph[u].append(v)
+        self.graph[v].append(u)
+
+    def display(self):
+        print("Undirected Graph:")
+
+        for vertex in self.graph:
+            print(vertex, "->", self.graph[vertex])
+
+
+g = UndirectedGraph()
+
+g.add_edge('A', 'B')
+g.add_edge('A', 'C')
+g.add_edge('B', 'D')
+g.add_edge('C', 'D')
+
+g.display()
+
+```
+
+## Sample Output
+<img width="347" height="312" alt="Screenshot 2026-11-29 165111" src="https://github.com/user-attachments/assets/836fe591-bf9f-4ee9-a9a5-5a0d8a0e7da5" />
+
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+## Program 31 : Weighted Directed Graph
+
+## Aim
+
+To implement a weighted directed graph in Python using an adjacency list representation and edge weights.
+
+## Program 
+
+```
+class WeightedDirectedGraph:
+    def __init__(self):
+        self.graph = {}
+
+    def add_vertex(self, vertex):
+        if vertex not in self.graph:
+            self.graph[vertex] = {}
+
+    def add_edge(self, u, v, weight):
+        self.add_vertex(u)
+        self.add_vertex(v)
+
+        self.graph[u][v] = weight
+
+    def display(self):
+        print("Weighted Directed Graph:")
+
+        for vertex, neighbours in self.graph.items():
+            print(vertex, "->", neighbours)
+
+
+g = WeightedDirectedGraph()
+
+g.add_edge('A', 'B', 5)
+g.add_edge('A', 'C', 3)
+g.add_edge('B', 'C', 2)
+g.add_edge('C', 'D', 4)
+
+g.display()
+
+```
+
+## Sample Output
+<img width="457" height="227" alt="Screenshot 2026-11-29 165830" src="https://github.com/user-attachments/assets/fcf5d020-b556-4d18-885d-8097ec3f5017" />
+
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+
+## Program 32 : Weighted Undirected Graph
+
+## Aim
+
+To implement a weighted undirected graph in Python using an adjacency list representation and weighted edges.
+
+## Program 
+```
+class WeightedUndirectedGraph:
+    def __init__(self):
+        self.graph = {}
+
+    def add_vertex(self, vertex):
+        if vertex not in self.graph:
+            self.graph[vertex] = {}
+
+    def add_edge(self, u, v, weight):
+        self.add_vertex(u)
+        self.add_vertex(v)
+
+        self.graph[u][v] = weight
+        self.graph[v][u] = weight
+
+    def display(self):
+        print("Weighted Undirected Graph:")
+
+        for vertex, neighbours in self.graph.items():
+            print(vertex, "->", neighbours)
+
+
+g = WeightedUndirectedGraph()
+
+g.add_edge('A', 'B', 4)
+g.add_edge('A', 'C', 2)
+g.add_edge('B', 'C', 5)
+g.add_edge('B', 'D', 3)
+
+g.display()
+
+```
+
+## Sample Output
+<img width="348" height="215" alt="Screenshot 2026-11-29 170443" src="https://github.com/user-attachments/assets/b17f95aa-e91b-4d8d-a2c8-c8c1097401ab" />
+
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+
+## Program 33 : Fractional Knapsack – Greedy Algorithm
+
+## Aim
+
+To implement the Fractional Knapsack problem using the Greedy algorithm to maximise the total value within a given capacity.
+
+## Program 
+```
+def fractional_knapsack(capacity, items):
+    items.sort(key=lambda item: item[1] / item[0], reverse=True)
+
+    total_value = 0
+    selected_items = []
+
+    for weight, value in items:
+        if capacity <= 0:
+            break
+
+        if weight <= capacity:
+            capacity -= weight
+            total_value += value
+            selected_items.append((weight, value, 1))
+        else:
+            fraction = capacity / weight
+            total_value += value * fraction
+            selected_items.append((weight, value, fraction))
+            capacity = 0
+
+    return total_value, selected_items
+
+
+n = int(input("Enter number of items: "))
+items = []
+
+for i in range(n):
+    weight = int(input("Enter weight of item: "))
+    value = int(input("Enter value of item: "))
+    items.append((weight, value))
+
+capacity = int(input("Enter knapsack capacity: "))
+
+maximum_value, selected = fractional_knapsack(capacity, items)
+
+print("Selected items (weight, value, fraction):")
+
+for item in selected:
+    print(item)
+
+print("Maximum value:", maximum_value)
+
+```
+
+## Sample Output
+<img width="637" height="487" alt="Screenshot 2026-11-29 170732" src="https://github.com/user-attachments/assets/0176ea5b-5f2b-4162-bcab-6461e06b8109" />
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+
+## Program 34 : Selection Sort
+
+## Aim
+
+To implement the Selection Sort algorithm in Python to arrange elements in ascending order.
+
+## Program
+```
+def selection_sort(arr):
+    n = len(arr)
+
+    for i in range(n):
+        min_index = i
+
+        for j in range(i + 1, n):
+            if arr[j] < arr[min_index]:
+                min_index = j
+
+        arr[i], arr[min_index] = arr[min_index], arr[i]
+
+    return arr
+
+
+arr = list(map(int, input("Enter array elements: ").split()))
+
+print("Original Array:", arr)
+
+sorted_array = selection_sort(arr)
+
+print("Sorted Array:", sorted_array)
+
+```
+## Sample Output
+<img width="428" height="176" alt="Screenshot 2026-11-29 171633" src="https://github.com/user-attachments/assets/c1c00933-ee89-42c1-9579-b1f3f17b61b6" />
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+## Program 35 : Positive, Negative or Zero
+
+## Aim
+
+To write a Python program to determine whether a given number is positive, negative, or zero.
+
+## Program 
+```
+def check_number(num):
+    if num > 0:
+        return "The number is Positive"
+    elif num < 0:
+        return "The number is Negative"
+    else:
+        return "The number is Zero"
+
+
+number = float(input("Enter a number: "))
+result = check_number(number)
+
+print(result)
+```
+## Sample Output
+<img width="301" height="127" alt="Screenshot 2026-11-29 172005" src="https://github.com/user-attachments/assets/cfc616f6-dd93-425c-9a71-7e5b3f6e12b0" />
+
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+## Program 36 : Day of the Week Using Nested If-Else
+
+## Aim
+
+To write a Python program to display the day of the week using nested if-else statements.
+
+## Program 
+```
+def find_day(day):
+    if day >= 1 and day <= 7:
+        if day == 1:
+            return "Monday"
+        else:
+            if day == 2:
+                return "Tuesday"
+            else:
+                if day == 3:
+                    return "Wednesday"
+                else:
+                    if day == 4:
+                        return "Thursday"
+                    else:
+                        if day == 5:
+                            return "Friday"
+                        else:
+                            if day == 6:
+                                return "Saturday"
+                            else:
+                                return "Sunday"
+    else:
+        return "Invalid day number"
+
+
+day = int(input("Enter day number (1-7): "))
+print("Day:", find_day(day))
+
+```
+## Sample Output
+<img width="368" height="128" alt="Screenshot 2026-11-29 172238" src="https://github.com/user-attachments/assets/005c9a67-1f8e-4a57-8e6f-d15faa04ba0e" />
+
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+## Program 37 : Sum of Even Numbers from 1 to N
+
+## Aim
+
+To write a Python program to calculate the sum of even numbers within a given range.
+
+## Program 
+```
+def sum_even_numbers(n):
+    total = 0
+    even_numbers = []
+
+    for i in range(1, n + 1):
+        if i % 2 == 0:
+            total += i
+            even_numbers.append(i)
+
+    print("Even numbers:", even_numbers)
+    return total
+
+
+n = int(input("Enter the value of N: "))
+
+if n < 1:
+    print("Please enter a positive number")
+else:
+    result = sum_even_numbers(n)
+    print("Sum of even numbers:", result)
+```
+## Sample Output
+<img width="331" height="192" alt="Screenshot 2026-11-29 211248" src="https://github.com/user-attachments/assets/cc93cbe7-70d5-42b7-be44-003647725466" />
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+
+## Program 38 : Simple Calculator
+
+## Aim
+
+To implement a simple calculator in Python that performs basic arithmetic operations using functions.
+
+## Program 
+```
+def calculator(a, b, operator):
+    if operator == '+':
+        return a + b
+    elif operator == '-':
+        return a - b
+    elif operator == '*':
+        return a * b
+    elif operator == '/':
+        if b != 0:
+            return a / b
+        else:
+            return "Division by zero is not allowed"
+    elif operator == '%':
+        if b != 0:
+            return a % b
+        else:
+            return "Modulo by zero is not allowed"
+    else:
+        return "Invalid operator"
+
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+op = input("Enter operator (+, -, *, /, %): ")
+
+result = calculator(num1, num2, op)
+
+print("Result:", result)
+```
+## Sample Output
+<img width="432" height="227" alt="Screenshot 2026-11-29 211546" src="https://github.com/user-attachments/assets/ac148a3c-ac55-4df0-89b8-e8a33c62230f" />
 
 [Back to Index](#index)
 
