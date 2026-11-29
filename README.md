@@ -211,6 +211,12 @@ Lakshmangarh, Rajasthan
     <td>28</td>
     <td>Dijkstra's Algorithm</td>
     <td><a href="#program-28-Dijkstras-Algorithm">Program 28</a></td>
+
+  <tr>
+    <td>29</td>
+    <td>Weighted Graph</td>
+    <td><a href="#program-29-Weighted-Graph">Program 29</a></td>
+  </tr>  
     
 </table>
 
@@ -2148,4 +2154,54 @@ for node, dist in distance.items():
 
 ---
 
+<div style="page-break-after: always;"></div>
+
+## Program 29 : Weighted Graph
+
+## Aim
+
+To implement a weighted graph in Python using a dictionary-based adjacency list representation and display the vertices, edges, and their corresponding weights.
+
+## Program
+
+```
+class WeightedGraph:
+    def __init__(self):
+        self.graph = {}
+
+    def add_vertex(self, vertex):
+        if vertex not in self.graph:
+            self.graph[vertex] = {}
+
+    def add_edge(self, u, v, weight):
+        self.add_vertex(u)
+        self.add_vertex(v)
+
+        self.graph[u][v] = weight
+        self.graph[v][u] = weight
+
+    def display(self):
+        print("Weighted Graph:")
+
+        for vertex, neighbours in self.graph.items():
+            print(vertex, "->", neighbours)
+
+
+g = WeightedGraph()
+
+g.add_edge('A', 'B', 5)
+g.add_edge('A', 'C', 3)
+g.add_edge('B', 'C', 2)
+g.add_edge('B', 'D', 4)
+
+g.display()
+
+```
+
+## Sample Output
+<img width="380" height="216" alt="Screenshot 2026-11-29 164043" src="https://github.com/user-attachments/assets/8516c892-b447-46ee-856f-fa51c8e63239" />
+
+[Back to Index](#index)
+
+---
 <div style="page-break-after: always;"></div>
