@@ -216,7 +216,7 @@ Lakshmangarh, Rajasthan
     <td>29</td>
     <td>Weighted Graph</td>
     <td><a href="#program-29-Weighted-Graph">Program 29</a></td>
-  </tr>  
+</tr>
     
 </table>
 
